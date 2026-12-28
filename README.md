@@ -48,6 +48,8 @@
 - Кнопка: D2 → GND.
 - Питание ESP: 5V → 5V, GND → GND.
 
+<img width="1483" height="692" alt="rebooter-esp8266" src="https://github.com/user-attachments/assets/8bf64121-3668-47f8-b39a-324fe60dd57c" />
+
 ## Первичная настройка Wi-Fi
 
 При первом запуске (или если в EEPROM нет SSID/пароля) устройство переходит в режим настройки:
